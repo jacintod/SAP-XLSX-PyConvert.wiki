@@ -1,6 +1,4 @@
 
-## Welcome to the SAP-XLSX-PyConvert wiki!
-
 ### Overview
 This project contains the python script and respective libraries used in converting Microsoft Excel files to CSV files.It includes the ABAP code which is used to wrap the SM69 Operating System command in SAP, which is used to call the Python Script as a function module and can be used in other ABAP reports and processes. 
 

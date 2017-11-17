@@ -1,6 +1,5 @@
 ## Requirements 
 
-####  This page contains all of the respective environment requirements
 This page contains the environment details in which the project was deployed and tested and the requirements for each respective module and library.
 
 ## Python Requirements 

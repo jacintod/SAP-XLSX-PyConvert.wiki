@@ -1,6 +1,6 @@
 
 ### Overview
-This project contains the python script and respective libraries used in converting Microsoft Excel files to CSV files.It includes the ABAP code which is used to wrap the SM69 Operating System command in SAP, which is used to call the Python Script as a function module and can be used in other ABAP reports and processes. 
+This project contains the python script used in converting Microsoft Excel files to CSV files. It includes the ABAP code which is calls the SM69 Operating System command in SAP. The ABAP function module is used to call the OS command or shell script, which in turn activates the Python virtualenv and calls the Python Script. 
 
 ### Background 
 There was a requirement to decommission a server that sent leads information via Microsoft Excel Files. 

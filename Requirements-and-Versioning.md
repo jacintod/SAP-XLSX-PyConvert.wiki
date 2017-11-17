@@ -6,15 +6,15 @@ This page contains the environment details in which the project was deployed and
 
 ## Python Requirements 
 The openpyxl package requires the following core packages:
-lxml 
-et_xmlfile 
-jdcal
+* lxml 
+* et_xmlfile 
+* jdcal
 
 The project was deployed on the following SAP Application Release 
-lxml 4.1.0
-jdcal 1.2
-openpyxl 2.3.4
-et_xmlfile 1.0.1
+* lxml 4.1.0
+* jdcal 1.2
+* openpyxl 2.3.4
+* et_xmlfile 1.0.1
 
 ## SAP ABAP Requirements 
 The function module is simply calling a ************SM69 OS Command************. It doesn't make use of any specific function modules that are installed as part of any specific modules. 

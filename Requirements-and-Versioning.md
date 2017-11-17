@@ -3,14 +3,13 @@
 ####  This page contains all of the respective environment requirements
 This page contains the environment details in which the project was deployed and tested and the requirements for each respective module and library.
 
-
 ## Python Requirements 
 The openpyxl package requires the following core packages:
 * lxml 
 * et_xmlfile 
 * jdcal
 
-The project was deployed on the following SAP Application Release 
+The project was deployed on the following python runtime environment
 * lxml 4.1.0
 * jdcal 1.2
 * openpyxl 2.3.4

@@ -1,14 +1,14 @@
 ## Requirements 
 
-This page contains the environment details in which the project was deployed and tested and the requirements for each respective module and library.
+This page contains the environment details and runtime information in which the project was developed, tested and deployed.
 
 ## Python Requirements 
 The openpyxl package requires the following core packages:
 * lxml 
 * et_xmlfile 
-* jdcal
+* jdcal 
 
-The script was tested and developed using the following libraries versions on the SAP Application Server :
+The script was tested and developed using the following runtime versions on the SAP Application Server environment:
 * BaseHTTPServer 0.3
 * SimpleHTTPServer 0.6
 * SocketServer 0.4
@@ -43,7 +43,7 @@ The script was tested and developed using the following libraries versions on th
 
 
 ## SAP ABAP Requirements 
-The function module is simply calling a ************SM69 OS Command************. It doesn't make use of any specific function modules that are installed as part of any specific modules. 
+The function module is simply calling a ************SM69 OS Command************. It doesn't make use of any other custom function modules. 
 
 The project was deployed on the following SAP Application Release 
 
